@@ -1,17 +1,16 @@
-import React from 'react';
-import Header from './components/Header';
-import CharacterList from './components/CharacterList';
-import './App.css';
+import Header from './components/header'
+import Main from './components/main_content'
+import Footer from './components/footer'
+import './index.css'
 
 function App() {
   return (
-    <div className="app">
-      <Header />
-      <main>
-        <CharacterList />
-      </main>
-    </div>
-  );
+    <>
+        <Header />
+        <Main />
+        <Footer />
+    </>
+  )
 }
 
-export default App;
+export default App

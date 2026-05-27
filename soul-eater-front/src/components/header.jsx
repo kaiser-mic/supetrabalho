@@ -1,12 +1,10 @@
-import React from 'react';
-
-const Header = () => {
+function Header() {
   return (
-    <header className="header">
-      <h1>Soul Eater - Shibusen</h1>
-      <p>Projeto de Front-End consumindo API Pública</p>
+    <header className="p-4 bg-danger text-white text-center shadow-sm">
+      <h2>Soul Eater - Shibusen</h2>
+      <p className="mb-0">Projeto de Front-End consumindo a Jikan API</p>
     </header>
-  );
-};
+  )
+}
 
-export default Header;
+export default Header
